@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Application Letter | Shubhankar Chavan | Bajaj Finserv</title>
+  <meta name="description" content="Application letter for Cybersecurity Manager / CISO Office / Risk Analyst at Bajaj Finserv." />
+  <style>
+    :root {
+      --bf-blue: #1976d2;
+      --bf-swiper: #007aff;
+      --bf-bg: #e5eaf7;
+      --bf-text: #666666;
+      --bf-dark: #032b5f;
+      --bf-navy: #064b91;
+      --bf-card: #ffffff;
+      --bf-line: #dee2e6;
+      --bf-soft: #f4f7ff;
+      --bf-green: #00a86b;
+      --bf-orange: #ffb020;
+      --bf-red: #e53935;
+      --radius: 8px;
+      --shadow: 0 28px 84px rgba(25, 118, 210, 0.22);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--bf-text);
+      font-family: Rubik, "Rubik Regular", "Segoe UI", Arial, sans-serif;
+      background:
+        radial-gradient(circle at 16% 9%, rgba(25, 118, 210, 0.22) 0 10rem, transparent 24rem),
+        radial-gradient(circle at 84% 12%, rgba(0, 122, 255, 0.18) 0 12rem, transparent 28rem),
+        linear-gradient(180deg, var(--bf-bg), #f8fbff 54%, #ffffff 100%);
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .page {
+      width: min(1180px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 28px 0 42px;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 22px;
+      min-height: 86px;
+      padding: 18px 22px;
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid var(--bf-line);
+      border-radius: var(--radius);
+      box-shadow: 0 18px 54px rgba(3, 43, 95, 0.1);
+      backdrop-filter: blur(18px);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      min-width: 0;
+    }
+
+    .brand img {
+      width: min(244px, 54vw);
+      height: auto;
+      display: block;
+    }
+
+    .role-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    .chip,
+    .tag,
+    .contact-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0;
+      border: 1px solid rgba(25, 118, 210, 0.18);
+      background: var(--bf-card);
+      color: var(--bf-dark);
+    }
+
+    .chip.primary {
+      color: var(--bf-card);
+      background: var(--bf-blue);
+      border-color: var(--bf-blue);
+    }
+
+    .hero {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1.03fr) minmax(340px, 0.97fr);
+      gap: 30px;
+      margin-top: 22px;
+      padding: clamp(30px, 5vw, 62px);
+      color: var(--bf-card);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background:
+        linear-gradient(120deg, rgba(3, 43, 95, 0.98), rgba(25, 118, 210, 0.92)),
+        radial-gradient(circle at 86% 16%, rgba(0, 122, 255, 0.74), transparent 26rem);
+      box-shadow: var(--shadow);
+      isolation: isolate;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      background:
+        linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+        linear-gradient(0deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+      background-size: 46px 46px;
+      mask-image: linear-gradient(90deg, transparent 0%, black 12%, black 82%, transparent 100%);
+      opacity: 0.36;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      width: 520px;
+      height: 520px;
+      right: -150px;
+      top: -170px;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle at 44% 50%, rgba(255, 255, 255, 0.28), transparent 30%),
+        conic-gradient(from 120deg, rgba(0, 122, 255, 0.9), rgba(25, 118, 210, 0.2), rgba(255, 255, 255, 0.18), rgba(0, 122, 255, 0.9));
+      filter: blur(2px);
+      animation: rotateGlow 14s linear infinite;
+      opacity: 0.92;
+    }
+
+    @keyframes rotateGlow {
+      to { transform: rotate(360deg); }
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 44px;
+      height: 4px;
+      border-radius: 99px;
+      background: linear-gradient(90deg, var(--bf-card), var(--bf-swiper), var(--bf-green));
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    h1 {
+      max-width: 780px;
+      margin-bottom: 22px;
+      font-size: clamp(2.45rem, 7vw, 5.8rem);
+      line-height: 0.96;
+      font-weight: 800;
+      letter-spacing: 0;
+      color: var(--bf-card);
+    }
+
+    .hero-copy {
+      max-width: 690px;
+      margin-bottom: 26px;
+      color: rgba(255, 255, 255, 0.86);
+      font-size: clamp(1rem, 1.6vw, 1.18rem);
+      line-height: 1.66;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 800;
+      transition: transform 160ms ease, box-shadow 160ms ease, background 160ms ease;
+    }
+
+    .button.primary {
+      color: var(--bf-blue);
+      background: var(--bf-card);
+      border: 1px solid var(--bf-card);
+      box-shadow: 0 18px 40px rgba(255, 255, 255, 0.2);
+    }
+
+    .button.secondary {
+      color: var(--bf-card);
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .button:hover,
+    .contact-link:hover {
+      transform: translateY(-2px);
+    }
+
+    .fin-panel {
+      position: relative;
+      min-height: 470px;
+      border-radius: var(--radius);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background:
+        radial-gradient(circle at 24% 18%, rgba(255, 255, 255, 0.18), transparent 13rem),
+        linear-gradient(145deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.04));
+      overflow: hidden;
+      backdrop-filter: blur(18px);
+    }
+
+    .shield {
+      position: absolute;
+      left: 50%;
+      top: 48%;
+      width: 210px;
+      height: 250px;
+      transform: translate(-50%, -50%);
+      background: linear-gradient(160deg, rgba(255, 255, 255, 0.96), rgba(229, 234, 247, 0.88));
+      clip-path: polygon(50% 0%, 92% 18%, 82% 76%, 50% 100%, 18% 76%, 8% 18%);
+      box-shadow: 0 26px 70px rgba(3, 43, 95, 0.3);
+    }
+
+    .shield::before {
+      content: "";
+      position: absolute;
+      inset: 18px;
+      background: linear-gradient(145deg, var(--bf-blue), var(--bf-swiper));
+      clip-path: inherit;
+    }
+
+    .shield::after {
+      content: "RBI";
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      color: var(--bf-card);
+      font-size: 2.4rem;
+      font-weight: 900;
+      letter-spacing: 0;
+    }
+
+    .risk-card {
+      position: absolute;
+      z-index: 3;
+      width: 150px;
+      padding: 14px;
+      color: var(--bf-dark);
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid rgba(255, 255, 255, 0.42);
+      border-radius: var(--radius);
+      box-shadow: 0 18px 42px rgba(3, 43, 95, 0.2);
+    }
+
+    .risk-card b {
+      display: block;
+      margin-bottom: 5px;
+      font-size: 0.93rem;
+    }
+
+    .risk-card small {
+      display: block;
+      color: var(--bf-text);
+      line-height: 1.35;
+    }
+
+    .risk-card.one { left: 24px; top: 42px; }
+    .risk-card.two { right: 24px; top: 96px; }
+    .risk-card.three { left: 34px; bottom: 72px; }
+    .risk-card.four { right: 34px; bottom: 38px; }
+
+    .pulse {
+      position: absolute;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--bf-card);
+      box-shadow: 0 0 22px var(--bf-card), 0 0 48px var(--bf-swiper);
+      animation: drift 5.6s ease-in-out infinite;
+    }
+
+    .pulse.a { left: 22%; top: 42%; }
+    .pulse.b { right: 18%; top: 40%; animation-delay: -1.6s; }
+    .pulse.c { left: 48%; bottom: 18%; animation-delay: -3s; background: var(--bf-green); }
+
+    @keyframes drift {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.58; }
+      50% { transform: translate3d(22px, -18px, 0) scale(1.35); opacity: 1; }
+    }
+
+    .letter {
+      display: grid;
+      grid-template-columns: minmax(0, 0.84fr) minmax(330px, 0.36fr);
+      gap: 22px;
+      margin-top: 22px;
+    }
+
+    .panel {
+      padding: clamp(24px, 4vw, 42px);
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, 0.96);
+      border: 1px solid var(--bf-line);
+      box-shadow: 0 20px 70px rgba(3, 43, 95, 0.08);
+    }
+
+    .panel.dark {
+      color: var(--bf-card);
+      background:
+        radial-gradient(circle at 92% 12%, rgba(0, 122, 255, 0.28), transparent 16rem),
+        linear-gradient(145deg, var(--bf-dark), var(--bf-blue));
+      border-color: rgba(255, 255, 255, 0.14);
+    }
+
+    .section {
+      padding: clamp(22px, 3.4vw, 36px) 0;
+      border-bottom: 1px solid rgba(3, 43, 95, 0.1);
+    }
+
+    .section:first-child {
+      padding-top: 0;
+    }
+
+    .section:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .salutation {
+      display: inline-flex;
+      margin-bottom: 18px;
+      padding: 8px 13px;
+      color: var(--bf-card);
+      background: var(--bf-blue);
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.9rem;
+    }
+
+    h2 {
+      margin-bottom: 14px;
+      color: var(--bf-dark);
+      font-size: clamp(1.38rem, 2.6vw, 2.25rem);
+      line-height: 1.08;
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+
+    .panel.dark h2 {
+      color: var(--bf-card);
+    }
+
+    .lead,
+    .section p,
+    .panel li {
+      color: var(--bf-text);
+      font-size: 1rem;
+      line-height: 1.72;
+    }
+
+    .panel.dark p,
+    .panel.dark li {
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 22px;
+    }
+
+    .skill-card {
+      min-height: 180px;
+      padding: 20px;
+      border-radius: var(--radius);
+      background:
+        radial-gradient(circle at 88% 12%, rgba(25, 118, 210, 0.14), transparent 8rem),
+        linear-gradient(145deg, #ffffff, var(--bf-soft));
+      border: 1px solid rgba(25, 118, 210, 0.13);
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 24px 58px rgba(25, 118, 210, 0.14);
+    }
+
+    .number {
+      display: inline-grid;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      margin-bottom: 18px;
+      color: var(--bf-card);
+      background: var(--bf-blue);
+      border-radius: 50%;
+      font-weight: 800;
+      font-size: 0.83rem;
+    }
+
+    .skill-card:nth-child(2) .number { background: var(--bf-dark); }
+    .skill-card:nth-child(3) .number { background: var(--bf-green); }
+    .skill-card:nth-child(4) .number { background: var(--bf-orange); color: var(--bf-dark); }
+
+    .skill-card h3 {
+      margin-bottom: 8px;
+      color: var(--bf-dark);
+      font-size: 1.05rem;
+      font-weight: 800;
+    }
+
+    .skill-card p {
+      margin: 0;
+      color: var(--bf-text);
+      font-size: 0.92rem;
+      line-height: 1.58;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .tag {
+      background: var(--bf-soft);
+    }
+
+    .tag.strong {
+      color: var(--bf-card);
+      background: var(--bf-blue);
+      border-color: var(--bf-blue);
+    }
+
+    .commitment {
+      position: relative;
+      margin-top: 22px;
+      padding: clamp(24px, 4vw, 38px);
+      color: var(--bf-card);
+      background:
+        radial-gradient(circle at 12% 18%, rgba(255, 255, 255, 0.26), transparent 13rem),
+        linear-gradient(120deg, var(--bf-dark), var(--bf-blue) 56%, var(--bf-swiper));
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 26px 74px rgba(25, 118, 210, 0.22);
+    }
+
+    .commitment::after {
+      content: "";
+      position: absolute;
+      right: -72px;
+      bottom: -92px;
+      width: 270px;
+      height: 270px;
+      border-radius: 50%;
+      border: 42px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .commitment h2,
+    .commitment p {
+      position: relative;
+      z-index: 1;
+      color: var(--bf-card);
+    }
+
+    .commitment p {
+      max-width: 850px;
+      margin-bottom: 0;
+      font-weight: 700;
+    }
+
+    .side-stack {
+      display: grid;
+      gap: 22px;
+      align-content: start;
+    }
+
+    .metadata-list {
+      display: grid;
+      gap: 0;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .metadata-list li {
+      padding: 15px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .metadata-list li:last-child {
+      border-bottom: 0;
+    }
+
+    .label {
+      display: block;
+      margin-bottom: 5px;
+      color: rgba(255, 255, 255, 0.72);
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    .value {
+      display: block;
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.38;
+    }
+
+    .contact-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .contact-link {
+      color: var(--bf-dark);
+      background: var(--bf-card);
+      box-shadow: 0 12px 30px rgba(25, 118, 210, 0.1);
+    }
+
+    .contact-link.accent {
+      color: var(--bf-card);
+      background: var(--bf-blue);
+      border-color: var(--bf-blue);
+    }
+
+    .closing {
+      margin-top: 22px;
+      padding: clamp(34px, 5vw, 58px);
+      color: var(--bf-card);
+      text-align: center;
+      border-radius: var(--radius);
+      background:
+        radial-gradient(circle at 28% 20%, rgba(0, 122, 255, 0.5), transparent 22rem),
+        radial-gradient(circle at 76% 48%, rgba(0, 168, 107, 0.24), transparent 24rem),
+        linear-gradient(145deg, var(--bf-dark), var(--bf-blue));
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .wish {
+      max-width: 1000px;
+      margin: 0 auto;
+      color: var(--bf-card);
+      font-size: clamp(1.8rem, 4.9vw, 4.45rem);
+      line-height: 1.04;
+      font-weight: 800;
+      text-shadow:
+        0 0 20px rgba(255, 255, 255, 0.28),
+        0 0 48px rgba(0, 122, 255, 0.56),
+        0 0 84px rgba(25, 118, 210, 0.5);
+    }
+
+    .footer-note {
+      margin-top: 20px;
+      color: rgba(255, 255, 255, 0.72);
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+
+    @media (max-width: 940px) {
+      .topbar,
+      .hero,
+      .letter {
+        grid-template-columns: 1fr;
+      }
+
+      .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .role-meta {
+        justify-content: flex-start;
+      }
+
+      .fin-panel {
+        min-height: 405px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        width: min(100% - 24px, 1180px);
+        padding-top: 12px;
+      }
+
+      .topbar {
+        padding: 16px;
+      }
+
+      .hero {
+        padding: 26px 18px;
+      }
+
+      h1 {
+        font-size: clamp(2.25rem, 15vw, 3.55rem);
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .fin-panel {
+        min-height: 356px;
+      }
+
+      .shield {
+        width: 164px;
+        height: 198px;
+      }
+
+      .risk-card {
+        width: 126px;
+        padding: 11px;
+      }
+
+      .risk-card.one { left: 10px; top: 20px; }
+      .risk-card.two { right: 10px; top: 58px; }
+      .risk-card.three { left: 10px; bottom: 46px; }
+      .risk-card.four { right: 10px; bottom: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="topbar" aria-label="Application header">
+      <a class="brand" href="https://www.bajajfinserv.in/careers" target="_blank" rel="noopener">
+        <img src="data:image/png;base64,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" alt="Bajaj Finserv logo" />
+      </a>
+      <div class="role-meta" aria-label="Role metadata">
+        <span class="chip primary">Cybersecurity Manager / CISO Office / Risk Analyst</span>
+        <span class="chip">BFSI / Fintech</span>
+        <span class="chip">RBI + Data Security</span>
+      </div>
+    </header>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <div class="eyebrow">Application Letter</div>
+        <h1 id="hero-title">Securing digital finance with risk-first discipline.</h1>
+        <p class="hero-copy">
+          Dear Bajaj Finserv hiring team, I am Shubhankar Chavan from MIT-ADT University, applying for the Cybersecurity Manager / CISO Office / Risk Analyst opportunity. Bajaj Finserv's role as one of India's diversified financial services companies across loans, cards, insurance, investments, payments, and digital finance makes security, regulatory confidence, and data protection deeply meaningful areas to contribute to.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="mailto:hr@bajajfinserv.in?subject=Application%20for%20Cybersecurity%20Manager%20%2F%20CISO%20Office%20%2F%20Risk%20Analyst%20-%20Shubhankar%20Chavan">Email HR</a>
+          <a class="button secondary" href="https://in.linkedin.com/jobs/bajaj-finserv-pune-jobs" target="_blank" rel="noopener">View Job Portal</a>
+        </div>
+      </div>
+
+      <aside class="fin-panel" aria-label="BFSI security visual">
+        <div class="shield" aria-hidden="true"></div>
+        <div class="risk-card one"><b>BFSI Security</b><small>trust in every journey</small></div>
+        <div class="risk-card two"><b>Compliance</b><small>RBI-aware controls</small></div>
+        <div class="risk-card three"><b>VAPT</b><small>find and fix gaps</small></div>
+        <div class="risk-card four"><b>Data Security</b><small>protect customer value</small></div>
+        <span class="pulse a"></span>
+        <span class="pulse b"></span>
+        <span class="pulse c"></span>
+      </aside>
+    </section>
+
+    <section class="letter" aria-label="Application letter body">
+      <article class="panel">
+        <section class="section">
+          <span class="salutation">Dear Bajaj Finserv Hiring Team,</span>
+          <p class="lead">
+            I am writing to express my interest in the Cybersecurity Manager / CISO Office / Risk Analyst role at Bajaj Finserv. I am particularly interested in Bajaj Finserv because the company operates in a high-trust BFSI environment where cybersecurity is tied directly to customer confidence, regulatory readiness, secure digital access, and responsible financial innovation.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>Why Bajaj Finserv</h2>
+          <p>
+            Bajaj Finserv's digital ecosystem covers loans, cards, insurance, investments, payments, EMI journeys, and customer-facing financial services at scale. That combination makes the security function both technically important and business-critical. I want to grow in an environment where risk analysis, regulatory compliance, data security, and secure product delivery are treated as core enablers of trust.
+          </p>
+          <p>
+            The role also aligns with the kind of disciplined security work I want to build toward: understanding RBI-aligned expectations, supporting control evidence, strengthening VAPT follow-up, protecting sensitive data, and helping teams translate risk into clear, practical action.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>What I Bring</h2>
+          <p>
+            As an MIT-ADT University student, I bring a serious learning mindset, structured documentation habits, and a growing foundation in security and compliance. I am not overstating my experience; I am offering commitment, responsibility, and the ability to learn quickly in a regulated technology environment.
+          </p>
+
+          <div class="cards">
+            <div class="skill-card">
+              <span class="number">01</span>
+              <h3>BFSI Security Focus</h3>
+              <p>Interest in securing customer journeys, financial workflows, identity, access, application posture, and digital service trust.</p>
+            </div>
+            <div class="skill-card">
+              <span class="number">02</span>
+              <h3>Regulatory Compliance</h3>
+              <p>Readiness to support policy mapping, control tracking, audit evidence, RBI framework awareness, and risk reporting.</p>
+            </div>
+            <div class="skill-card">
+              <span class="number">03</span>
+              <h3>VAPT &amp; Remediation</h3>
+              <p>Practical interest in vulnerability assessment cycles, finding gaps, coordinating remediation, and validating closure.</p>
+            </div>
+            <div class="skill-card">
+              <span class="number">04</span>
+              <h3>Data Security Mindset</h3>
+              <p>Motivation to protect sensitive data through careful access control, monitoring, classification, privacy, and secure handling.</p>
+            </div>
+          </div>
+
+          <div class="tags" aria-label="Skill tags">
+            <span class="tag strong">BFSI Security</span>
+            <span class="tag">Regulatory Compliance</span>
+            <span class="tag">RBI Frameworks</span>
+            <span class="tag">VAPT</span>
+            <span class="tag">Data Security</span>
+            <span class="tag">Risk Analysis</span>
+            <span class="tag">Audit Evidence</span>
+            <span class="tag">CISO Office Support</span>
+          </div>
+        </section>
+
+        <section class="commitment">
+          <h2>My Commitment</h2>
+          <p>
+            If selected, I will bring attention to detail, confidentiality, and ownership to the role. I will learn Bajaj Finserv's control environment carefully, support risk and compliance work with accuracy, follow through on security findings, and contribute to the protection of customer trust across digital financial services.
+          </p>
+        </section>
+      </article>
+
+      <aside class="side-stack">
+        <section class="panel dark">
+          <h2>Role Snapshot</h2>
+          <ul class="metadata-list">
+            <li>
+              <span class="label">Company</span>
+              <span class="value">Bajaj Finserv</span>
+            </li>
+            <li>
+              <span class="label">Role</span>
+              <span class="value">Cybersecurity Manager / CISO Office / Risk Analyst</span>
+            </li>
+            <li>
+              <span class="label">Focus</span>
+              <span class="value">BFSI Security, Regulatory Compliance, RBI Frameworks, VAPT, Data Security</span>
+            </li>
+            <li>
+              <span class="label">HR / Careers</span>
+              <span class="value"><a href="mailto:hr@bajajfinserv.in">hr@bajajfinserv.in</a></span>
+            </li>
+          </ul>
+        </section>
+
+        <section class="panel">
+          <h2>Sign-Off</h2>
+          <p>
+            Thank you for considering my application. I would be grateful for the opportunity to discuss how I can contribute to Bajaj Finserv's cybersecurity, risk, compliance, and data protection goals while learning from your teams.
+          </p>
+          <p><strong>Warm regards,</strong><br />Shubhankar Chavan<br />MIT-ADT University</p>
+
+          <div class="contact-grid" aria-label="Contact links">
+            <a class="contact-link accent" href="mailto:shubhankarchavan01@gmail.com">Email Me</a>
+            <a class="contact-link" href="tel:+919657526862">Call</a>
+            <a class="contact-link" href="https://shubhankargithub.github.io/SHUBHANKAR/" target="_blank" rel="noopener">Portfolio</a>
+            <a class="contact-link" href="https://github.com/shubhankargithub" target="_blank" rel="noopener">GitHub</a>
+            <a class="contact-link" href="https://www.linkedin.com/in/shubhankarchavan/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="contact-link" href="http://g.co/kgs/Z9ug8w" target="_blank" rel="noopener">Google Profile</a>
+            <a class="contact-link" href="https://www.bajajfinserv.in/careers" target="_blank" rel="noopener">Careers Page</a>
+          </div>
+        </section>
+      </aside>
+    </section>
+
+    <section class="closing" aria-label="Closing wish">
+      <p class="wish">Wishing Bajaj Finserv continued success and leadership in secure, trusted, and inclusive digital financial services.</p>
+      <p class="footer-note">
+        Application prepared for the Cybersecurity Manager / CISO Office / Risk Analyst role by Shubhankar Chavan.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
